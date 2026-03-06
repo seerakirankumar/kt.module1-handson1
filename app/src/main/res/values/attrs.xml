@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="StylizedButton">
+        <attr name="buttonCornerRadius" format="dimension" />
+        <attr name="buttonBackgroundColor" format="color" />
+        <attr name="buttonText" format="string" />
+    </declare-styleable>
+
+    <declare-styleable name="ValidatedTextInput">
+        <attr name="hint" format="string" />
+        <attr name="validationPattern" format="string" />
+        <attr name="errorMessage" format="string" />
+    </declare-styleable>
+</resources>
